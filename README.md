@@ -1,29 +1,29 @@
-# Weather Fieldnotes — Task 6
+# The Weather Desk — Task 6
 
-A responsive live weather dashboard built with the JavaScript Fetch API and Open-Meteo.
+A live weather report built with vanilla JavaScript and the Fetch API.
 
-## What it does
-Search a city, resolve its coordinates, then fetch current conditions, hourly outlook and a seven-day forecast. Switch between Celsius and Fahrenheit or request weather for the browser's current location.
+## Assignment requirements
+- Fetch data from a public API.
+- Display returned data dynamically.
+- Show a loading state while requests are running.
+- Handle failed requests and missing search results.
+- Keep the interface functional and usable.
 
-## API integration
+## What this project does
+Search a town using Open-Meteo Geocoding, then request current conditions, hourly readings and a seven-day outlook from Open-Meteo Forecast. Temperature and wind units can be switched between Celsius/km/h and Fahrenheit/mph. Browser location is optional.
+
+## API endpoints
 - Geocoding: `https://geocoding-api.open-meteo.com/v1/search`
 - Forecast: `https://api.open-meteo.com/v1/forecast`
 
-No API key is required. The app handles loading, HTTP failures, no matching place, incomplete responses and geolocation errors. A request counter prevents stale results replacing newer searches.
-
-## Interface
-Sky-and-field visual direction, editorial typography, relevant cloud photograph, readable forecast rows, responsive layout and a footer crediting Open-Meteo.
+No API key is needed for this demonstration. The interface includes a visible loading/error status, handles empty search results and ignores stale requests.
 
 ## Run
-Open `index.html` in a browser with internet access. City search works on GitHub Pages. Browser geolocation requires HTTPS or localhost and permission.
+Open `index.html` in a modern browser with internet access. Geolocation needs HTTPS or localhost and the user's permission.
 
 ## Files
-- `index.html` — page structure
-- `style.css` — responsive styling
-- `script.js` — Fetch API requests and rendering
-- `docs/API-AND-TESTING.md` — request flow and manual test plan
+- `index.html` — report structure
+- `style.css` — responsive editorial layout
+- `script.js` — API requests, state and rendering
 
-## Stack
-HTML · CSS · JavaScript Fetch API · Open-Meteo
-
-**Author:** Majid Qasim · Synent Technologies Web Development Internship
+**Data:** Open-Meteo · **Author:** Majid Qasim
